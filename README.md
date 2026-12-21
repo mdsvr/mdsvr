@@ -1,37 +1,61 @@
-# Durga Sai Vardhan Reddy Meka (`mdsvr`)
+<p align="center">
+  <img src="assets/voyage.svg" width="100%" alt="Sea chart of my route so far: VIT-AP University, SwiftSafe, FlyRank, AeroPatch, then microsoft/FreeHand as the #9 contributor">
+</p>
 
-**AI/ML & Security Engineer** · B.Tech AI & ML, VIT-AP (2025) · Ex-ML Intern @ FlyRank AI · Ex-Cybersecurity AI/ML Researcher @ SwiftSafe
+<p align="center">
+  <a href="https://mdsvr.github.io"><img src="https://img.shields.io/badge/Portfolio-mdsvr.github.io-0F2B46?style=for-the-badge&labelColor=0F2B46&color=1B4E57" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/durgasaivardhanreddymeka/"><img src="https://img.shields.io/badge/LinkedIn-durgasaivardhanreddymeka-0F2B46?style=for-the-badge&logo=linkedin&labelColor=0F2B46&color=1B4E57" alt="LinkedIn"></a>
+  <a href="mailto:vardhanmdsvr@gmail.com"><img src="https://img.shields.io/badge/Email-vardhanmdsvr%40gmail.com-0F2B46?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F2B46&color=1B4E57" alt="Email"></a>
+</p>
 
-Building production-grade ML pipelines, multi-agent systems, and security-hardened developer tools.
+I'm an AI/ML engineer from Vijayawada with a B.Tech in AI & ML from VIT-AP (2025). I've worked as an ML intern at FlyRank and a cybersecurity AI/ML researcher at SwiftSafe. Most of what I build is an agent that does real work, plus the guardrails that keep it from doing damage.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mdsvr.github.io-111827?style=flat-square)](https://mdsvr.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-durgasaivardhanreddymeka-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/durgasaivardhanreddymeka/)
-[![Email](https://img.shields.io/badge/Email-vardhanmdsvr%40gmail.com-EA4335?style=flat-square&logo=gmail)](mailto:vardhanmdsvr@gmail.com)
+## Charted upstream
 
----
+**#9 contributor to [microsoft/FreeHand](https://github.com/microsoft/FreeHand/graphs/contributors)** by commits over the last 3 months. Every fix below shipped with a regression test.
 
-## Open Source Contributions
+| PR | What it fixed |
+|---|---|
+| [**#856**](https://github.com/microsoft/FreeHand/pull/856) · fixes [#841](https://github.com/microsoft/FreeHand/issues/841) | Reopening a conversation while the model was still writing showed the reply from the middle. The server now returns the reply so far with the number of its last event, and the page resumes the stream after that number, so nothing is lost or repeated. |
+| [**#852**](https://github.com/microsoft/FreeHand/pull/852) · fixes [#844](https://github.com/microsoft/FreeHand/issues/844) | With one conversation open in two tabs, saving a draft in one tab wiped the files and images attached in the other. Each tab now writes only the attachments it changed. |
+| [**#563**](https://github.com/microsoft/FreeHand/pull/563) · fixes [#531](https://github.com/microsoft/FreeHand/issues/531) | Branch and remote names starting with `-` could inject Git options. They're now rejected, and `git push --set-upstream` separates arguments with `--`. Verified on macOS and Linux CI, Python 3.10–3.14. |
 
-**#9 contributor to [microsoft/FreeHand](https://github.com/microsoft/FreeHand/graphs/contributors)** (by commits, last 3 months)
+## Ships I've built
 
-### Merged
-- **[microsoft/FreeHand#856](https://github.com/microsoft/FreeHand/pull/856)** *(fixes [#841](https://github.com/microsoft/FreeHand/issues/841))* — Reopening a conversation while the model is still writing now shows the reply from its start. The server returns the reply so far with the number of its last event, and the page resumes the event stream after that number, so no text is lost or repeated between loading the conversation and connecting. Added server and browser regression tests.
-- **[microsoft/FreeHand#852](https://github.com/microsoft/FreeHand/pull/852)** *(fixes [#844](https://github.com/microsoft/FreeHand/issues/844))* — With one conversation open in two tabs, saving a draft in one tab no longer wipes the files and images attached in the other. Each tab now writes only the attachments it changed, with a two-tab browser regression test.
-- **[microsoft/FreeHand#563](https://github.com/microsoft/FreeHand/pull/563)** *(fixes [#531](https://github.com/microsoft/FreeHand/issues/531), commit `2b4cef1`)* — Fixed a Git CLI command-line option-injection vulnerability by rejecting leading-dash branch and remote names in `gitflow` and `workbench` push flows, enforcing `--` argument separation in `git push --set-upstream`, and adding cross-platform regression tests (verified across macOS & Linux CI, Python 3.10–3.14).
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/mdsvr/AeroPatch">AeroPatch</a></h3>
+      <sub>AI × AppSec</sub>
+      <p>Finds and fixes Python vulnerabilities on a 4 GB laptop GPU with a 4B model. Opengrep and Bandit detect, a repair loop patches, and a network-less Docker sandbox verifies, with a frontier-model fallback and an MCP server. Hardened against forged verdicts, SSRF, symlink escapes and secret leaks.</p>
+      <sub>Python · Docker · MCP · Qwen3.5-4B · Apache-2.0</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/mdsvr/Quintyx">Quintyx</a></h3>
+      <sub>Multi-agent systems</sub>
+      <p>Autonomous multi-agent trading framework. LLM calls fall back <code>Gemini → OpenRouter → OpenAI → offline</code>, signals come from a parallel indicator engine with Hurst regime detection, and a confidence-gated risk layer decides. Tested with a no-lookahead backtester and walk-forward tuning.</p>
+      <sub>Python · FastAPI · WebSockets · LLMs</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/mdsvr/flyrank">FlyRank Search Ranking</a></h3>
+      <sub>Applied ML</sub>
+      <p>Ranking pipeline on ~79M production search rows across 28 clients. Nested CV over 16 configs picked an 8-feature logistic regression that beat the hand-written baseline at <code>precision@50</code>: <b>0.90 vs 0.68</b>, under client-clustered bootstrap resampling.</p>
+      <sub>Python · Scikit-learn · Pandas</sub>
+    </td>
+  </tr>
+</table>
 
----
+## On board
 
-## Strongest Projects
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,pytorch,sklearn,fastapi,docker,postgres,mongodb,githubactions,linux&theme=dark" alt="Python, TypeScript, PyTorch, scikit-learn, FastAPI, Docker, PostgreSQL, MongoDB, GitHub Actions, Linux">
+</p>
 
-| Project | Focus | Highlights | Stack |
-|---|---|---|---|
-| **[AeroPatch](https://github.com/mdsvr/AeroPatch)** | AI × AppSec | Local-first Python vulnerability remediation on a 4 GB laptop GPU (4B model) with Opengrep/Bandit detection, repair loop, network-less Docker sandbox verification, frontier fallback, and MCP server (`Apache-2.0`). Hardened against forged verdicts, SSRF, symlink escapes and secret leaks. | Python, Docker, MCP, Qwen3.5-4B |
-| **[Quintyx](https://github.com/mdsvr/Quintyx)** | Multi-Agent Systems | Autonomous multi-agent trading framework with multi-provider LLM fallback routing (`Gemini → OpenRouter → OpenAI → offline`), parallel indicator engine, Hurst regime detection, confidence-gated risk layer, no-lookahead backtester with walk-forward tuning, and FastAPI/WebSocket dashboard. | Python, FastAPI, WebSockets, LLMs |
-| **[FlyRank Search Ranking](https://github.com/mdsvr/flyrank)** | Applied ML | Search-ranking pipeline on ~79M production search rows across 28 clients; nested CV (16 configs) selected an 8-feature logistic regression beating the hand-rule baseline at `precision@50` (`0.90` vs `0.68`) under client-clustered bootstrap resampling. | Python, Scikit-learn, Pandas |
+LLMs and RAG · multi-agent orchestration · hybrid retrieval (BGE + BM25) · NLI-checked citations · MCP · network-isolated sandboxing
 
----
+## Log of the year
 
-## Tech Stack
-- **Languages:** Python · TypeScript · SQL
-- **AI / ML:** PyTorch · LLMs & RAG · Multi-Agent Orchestration · Hybrid Retrieval (BGE / BM25) · NLI Verification · Scikit-learn
-- **Backend & Security:** FastAPI · Docker · Network-Isolated Sandboxing · PostgreSQL · MongoDB · MCP · GitHub Actions CI
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdsvr/mdsvr/output/github-contribution-grid-snake-dark.svg">
+  <img alt="My GitHub contribution graph, eaten square by square" src="https://raw.githubusercontent.com/mdsvr/mdsvr/output/github-contribution-grid-snake.svg">
+</picture>

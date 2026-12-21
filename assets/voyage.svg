@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="t d">
+  <title id="t">Durga Sai Vardhan Reddy Meka: AI/ML and security engineer</title>
+  <desc id="d">A sea chart of the route so far: VIT-AP University, SwiftSafe, FlyRank, then microsoft/FreeHand as the #9 contributor.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1E4466" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="78%" cy="62%" r="55%">
+      <stop offset="0" stop-color="#16395C"/>
+      <stop offset="1" stop-color="#0F2B46"/>
+    </radialGradient>
+    <path id="route" pathLength="1000" d="M150 330 C 260 250, 330 340, 430 290 S 600 190, 690 250 S 860 330, 930 240 S 1010 150, 1060 165"/>
+    <style>
+      .serif{font-family:Georgia,'Times New Roman',serif}
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .route{fill:none;stroke:#F2C14E;stroke-width:2.5;stroke-dasharray:9 7;stroke-linecap:round}
+      .reveal{fill:none;stroke:#fff;stroke-width:10;stroke-dasharray:1000 1000;stroke-dashoffset:1000;animation:draw 7s ease-in-out infinite}
+      .ship{offset-path:path("M150 330 C 260 250, 330 340, 430 290 S 600 190, 690 250 S 860 330, 930 240 S 1010 150, 1060 165");offset-rotate:0deg;animation:sail 7s ease-in-out infinite}
+      .wave{animation:drift 6s linear infinite}
+      .beacon{animation:pulse 2.4s ease-out infinite;transform-origin:1060px 165px}
+      @keyframes draw{0%{stroke-dashoffset:1000}85%,100%{stroke-dashoffset:0}}
+      @keyframes sail{0%{offset-distance:0%}85%,100%{offset-distance:100%}}
+      @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-40px)}}
+      @keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+      @media (prefers-reduced-motion:reduce){.reveal,.ship,.wave,.beacon{animation:none}.reveal{stroke-dashoffset:0}.ship{offset-distance:100%}}
+    </style>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="420"><use href="#route" class="reveal"/></mask>
+  </defs>
+
+  <rect width="1200" height="420" fill="url(#glow)"/>
+  <rect width="1200" height="420" fill="url(#grid)" opacity=".55"/>
+  <rect x="10" y="10" width="1180" height="400" fill="none" stroke="#EDE6D3" stroke-opacity=".35"/>
+  <g class="mono" font-size="11" fill="#EDE6D3" fill-opacity=".35">
+    <text x="22" y="404">16°30′N</text><text x="1112" y="404">80°39′E</text>
+    <text x="22" y="28">CHART MDSVR-01</text>
+  </g>
+
+  <!-- soundings -->
+  <g class="mono" font-size="10" fill="#8FD3C8" fill-opacity=".38">
+    <text x="560" y="372">57</text>
+    <text x="770" y="370">88</text><text x="820" y="395">104</text><text x="300" y="380">31</text>
+    <text x="1010" y="372">120</text>
+    <text x="860" y="110">76</text>
+  </g>
+
+  <!-- islands -->
+  <g fill="#1B4E57" stroke="#8FD3C8" stroke-opacity=".55" stroke-width="1.5">
+    <path d="M110 340 q20 -30 55 -22 q30 6 28 28 q-6 22 -40 22 q-40 0 -43 -28z"/>
+    <path d="M400 300 q12 -24 40 -18 q26 6 22 26 q-8 16 -36 14 q-30 -2 -26 -22z"/>
+    <path d="M660 262 q14 -28 44 -20 q24 8 18 28 q-10 14 -38 12 q-28 -4 -24 -20z"/>
+    <path d="M900 252 q14 -26 42 -20 q26 6 20 26 q-8 16 -36 14 q-30 -2 -26 -20z"/>
+    <path d="M1030 175 q16 -32 50 -24 q30 8 24 32 q-10 20 -44 16 q-34 -4 -30 -24z"/>
+  </g>
+
+  <!-- route -->
+  <use href="#route" class="route" opacity=".22"/>
+  <use href="#route" class="route" mask="url(#m)"/>
+
+  <!-- waypoints -->
+  <g class="serif" fill="#EDE6D3">
+    <circle cx="150" cy="330" r="5" fill="#F2C14E"/>
+    <text x="96" y="378" font-size="15">VIT-AP University</text>
+    <text x="96" y="395" font-size="12" class="mono" fill-opacity=".6">B.Tech AI &amp; ML, 2021–25</text>
+
+    <circle cx="430" cy="290" r="5" fill="#F2C14E"/>
+    <text x="388" y="338" font-size="15">SwiftSafe</text>
+    <text x="388" y="355" font-size="12" class="mono" fill-opacity=".6">security ML research, 2026</text>
+
+    <circle cx="690" cy="250" r="5" fill="#F2C14E"/>
+    <text x="646" y="298" font-size="15">FlyRank</text>
+    <text x="646" y="315" font-size="12" class="mono" fill-opacity=".6">ML engineering, 2026</text>
+
+    <circle cx="930" cy="240" r="5" fill="#F2C14E"/>
+    <text x="884" y="288" font-size="15">AeroPatch</text>
+    <text x="884" y="305" font-size="12" class="mono" fill-opacity=".6">local AI vuln repair, 2026</text>
+  </g>
+
+  <!-- destination -->
+  <circle class="beacon" cx="1060" cy="165" r="10" fill="none" stroke="#E05A47" stroke-width="2"/>
+  <circle cx="1060" cy="165" r="7" fill="#E05A47"/>
+  <g class="serif" fill="#EDE6D3" text-anchor="end">
+    <text x="1170" y="112" font-size="17">microsoft/FreeHand</text>
+    <text x="1170" y="134" font-size="13" class="mono" fill="#F2C14E">#9 contributor · 3 merged PRs</text>
+  </g>
+
+  <!-- ship -->
+  <g class="ship">
+    <g transform="translate(-14 -22)">
+      <path d="M2 18 h26 l-5 7 h-16 z" fill="#EDE6D3"/>
+      <path d="M14 2 v16" stroke="#EDE6D3" stroke-width="1.8"/>
+      <path d="M15 3 l10 12 h-10 z" fill="#F2C14E"/>
+      <path d="M13 5 l-8 11 h8 z" fill="#EDE6D3" fill-opacity=".8"/>
+    </g>
+  </g>
+
+  <!-- compass rose -->
+  <g transform="translate(1140 290)" fill="none" stroke="#EDE6D3" stroke-opacity=".5">
+    <circle r="34"/><circle r="26" stroke-dasharray="2 4"/>
+    <path d="M0 -44 L6 0 L0 44 L-6 0 Z" fill="#EDE6D3" fill-opacity=".25"/>
+    <path d="M-44 0 L0 -6 L44 0 L0 6 Z" fill="#EDE6D3" fill-opacity=".12"/>
+    <text y="-50" text-anchor="middle" font-size="12" class="serif" fill="#EDE6D3" fill-opacity=".7" stroke="none">N</text>
+  </g>
+
+  <!-- title block -->
+  <g class="serif" fill="#EDE6D3">
+    <text x="60" y="92" font-size="44" letter-spacing=".5">Durga Sai Vardhan Reddy Meka</text>
+    <text x="62" y="128" font-size="19" font-style="italic" fill="#8FD3C8">AI/ML &amp; security engineer. I build agents, then make them safe to run.</text>
+  </g>
+
+  <!-- waves -->
+  <g class="wave" stroke="#8FD3C8" stroke-opacity=".3" fill="none" stroke-width="1.4">
+    <path d="M200 190 q10 -6 20 0 t20 0 t20 0 t20 0 M260 215 q10 -6 20 0 t20 0 t20 0"/>
+    <path d="M560 200 q10 -6 20 0 t20 0 t20 0 t20 0 M800 175 q10 -6 20 0 t20 0 t20 0"/>
+    <path d="M500 395 q10 -6 20 0 t20 0 t20 0 M760 330 q10 -6 20 0 t20 0 t20 0 t20 0"/>
+  </g>
+</svg>
