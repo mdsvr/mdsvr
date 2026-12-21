@@ -48,7 +48,16 @@ I'm an AI/ML engineer from Vijayawada with a B.Tech in AI & ML from VIT-AP (2025
 ## On board
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,pytorch,sklearn,fastapi,docker,postgres,mongodb,githubactions,linux&theme=dark" alt="Python, TypeScript, PyTorch, scikit-learn, FastAPI, Docker, PostgreSQL, MongoDB, GitHub Actions, Linux">
+  <a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" height="48"></a>
+  <a href="https://www.typescriptlang.org" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" height="48"></a>
+  <a href="https://pytorch.org" title="PyTorch"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" height="48"></a>
+  <a href="https://scikit-learn.org" title="scikit-learn"><img src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="scikit-learn" height="48"></a>
+  <a href="https://fastapi.tiangolo.com" title="FastAPI"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" height="48"></a>
+  <a href="https://www.docker.com" title="Docker"><img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" height="48"></a>
+  <a href="https://www.postgresql.org" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" height="48"></a>
+  <a href="https://www.mongodb.com" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" height="48"></a>
+  <a href="https://github.com/features/actions" title="GitHub Actions"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" alt="GitHub Actions" height="48"></a>
+  <a href="https://www.kernel.org" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" height="48"></a>
 </p>
 
 LLMs and RAG · multi-agent orchestration · hybrid retrieval (BGE + BM25) · NLI-checked citations · MCP · network-isolated sandboxing
