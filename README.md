@@ -6,7 +6,7 @@ Building production-grade ML pipelines, multi-agent systems, and security-harden
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mdsvr.github.io-111827?style=flat-square)](https://mdsvr.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-durgasaivardhanreddymeka-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/durgasaivardhanreddymeka/)
-[![Email](https://img.shields.io/badge/Email-mdsvrvardhan%40gmail.com-EA4335?style=flat-square&logo=gmail)](mailto:mdsvrvardhan@gmail.com)
+[![Email](https://img.shields.io/badge/Email-vardhanmdsvr%40gmail.com-EA4335?style=flat-square&logo=gmail)](mailto:vardhanmdsvr@gmail.com)
 
 ---
 
@@ -18,14 +18,6 @@ Building production-grade ML pipelines, multi-agent systems, and security-harden
 - **[microsoft/FreeHand#856](https://github.com/microsoft/FreeHand/pull/856)** *(fixes [#841](https://github.com/microsoft/FreeHand/issues/841))* — Reopening a conversation while the model is still writing now shows the reply from its start. The server returns the reply so far with the number of its last event, and the page resumes the event stream after that number, so no text is lost or repeated between loading the conversation and connecting. Added server and browser regression tests.
 - **[microsoft/FreeHand#852](https://github.com/microsoft/FreeHand/pull/852)** *(fixes [#844](https://github.com/microsoft/FreeHand/issues/844))* — With one conversation open in two tabs, saving a draft in one tab no longer wipes the files and images attached in the other. Each tab now writes only the attachments it changed, with a two-tab browser regression test.
 - **[microsoft/FreeHand#563](https://github.com/microsoft/FreeHand/pull/563)** *(fixes [#531](https://github.com/microsoft/FreeHand/issues/531), commit `2b4cef1`)* — Fixed a Git CLI command-line option-injection vulnerability by rejecting leading-dash branch and remote names in `gitflow` and `workbench` push flows, enforcing `--` argument separation in `git push --set-upstream`, and adding cross-platform regression tests (verified across macOS & Linux CI, Python 3.10–3.14).
-- **[mks257/CulRag#26](https://github.com/mks257/CulRag/pull/26)** — Removed leftover `PLACEHOLDER` markers across manuscript sections in the CulRAG nutrition RAG project.
-
-### Active Upstream PRs
-- **[microsoft/FreeHand#623](https://github.com/microsoft/FreeHand/pull/623)** — Keeps offline transcript edits provisional when a session resumes.
-- **[microsoft/FreeHand#564](https://github.com/microsoft/FreeHand/pull/564)** *(fixes [#508](https://github.com/microsoft/FreeHand/issues/508))* — Added a `crypto.getRandomValues` UUID v4 fallback in the Web UI when `crypto.randomUUID` is unavailable on plain HTTP origins.
-- **[microsoft/FreeHand#562](https://github.com/microsoft/FreeHand/pull/562)** *(fixes [#535](https://github.com/microsoft/FreeHand/issues/535))* — Fixed streamed OpenAI-compatible Chat Completions tool-call assembly for omitted, `null`, or reused `index` fields and `call_N` ID collisions.
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall/pulls?q=is%3Apr+author%3Amdsvr)** *(7 open PRs)* — Windows automation safety guards, non-blocking file I/O in async server code, `--owner-token-stdin` to keep tokens out of the environment, and explicit UTF-8 text I/O.
-- **[nasscomAI/onboarding-agent#9](https://github.com/nasscomAI/onboarding-agent/pull/9)** — Hardened agent execution with PII-redacted logs, fail-safe human escalation, retry/backoff, and `--max-steps` bounds.
 
 ---
 
