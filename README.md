@@ -16,9 +16,9 @@ I'm an AI/ML engineer from Vijayawada with a B.Tech in AI & ML from VIT-AP (2025
 
 | PR | What it fixed |
 |---|---|
-| [**#856**](https://github.com/microsoft/FreeHand/pull/856) · fixes [#841](https://github.com/microsoft/FreeHand/issues/841) | Reopening a conversation while the model was still writing showed the reply from the middle. The server now returns the reply so far with the number of its last event, and the page resumes the stream after that number, so nothing is lost or repeated. |
-| [**#852**](https://github.com/microsoft/FreeHand/pull/852) · fixes [#844](https://github.com/microsoft/FreeHand/issues/844) | With one conversation open in two tabs, saving a draft in one tab wiped the files and images attached in the other. Each tab now writes only the attachments it changed. |
-| [**#563**](https://github.com/microsoft/FreeHand/pull/563) · fixes [#531](https://github.com/microsoft/FreeHand/issues/531) | Branch and remote names starting with `-` could inject Git options. They're now rejected, and `git push --set-upstream` separates arguments with `--`. Verified on macOS and Linux CI, Python 3.10–3.14. |
+| [**#856**](https://github.com/microsoft/FreeHand/pull/856) | Reopening a conversation while the model was still writing showed the reply from the middle. The server now returns the reply so far with the number of its last event, and the page resumes the stream after that number, so nothing is lost or repeated. Fixes [#841](https://github.com/microsoft/FreeHand/issues/841). |
+| [**#852**](https://github.com/microsoft/FreeHand/pull/852) | With one conversation open in two tabs, saving a draft in one tab wiped the files and images attached in the other. Each tab now writes only the attachments it changed. Fixes [#844](https://github.com/microsoft/FreeHand/issues/844). |
+| [**#563**](https://github.com/microsoft/FreeHand/pull/563) | Branch and remote names starting with `-` could inject Git options. They're now rejected, and `git push --set-upstream` separates arguments with `--`. Verified on macOS and Linux CI, Python 3.10–3.14. Fixes [#531](https://github.com/microsoft/FreeHand/issues/531). |
 
 ## Ships I've built
 
